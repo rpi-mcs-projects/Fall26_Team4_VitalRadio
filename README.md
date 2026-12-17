@@ -4,9 +4,13 @@
 
 
 ## Setup
-1. Download and extract the repository.
-2. Open the `code` folder.
-3. All experimental recordings are included in the `1023dataset` folder
+1. Download and extract this repository.
+2. Download the experimental dataset using the Google Drive link provided in the repository below.
+3. Extract the 1023dataset folder into the code directory.
+
+Dataset:
+https://github.com/phish-tech/mmWave-Heartbeat-Dataset-Preprocessing-Toolbox-
+
 
 ## Running the Analysis
 1. Open `final_proj_script.m` in MATLAB.
